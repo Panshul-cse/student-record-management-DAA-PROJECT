@@ -1,0 +1,13 @@
+class Solution:
+    def powMod(self, x, n, M):
+        def powerr(x,n):
+            b=n//2
+            half=x**b
+            if n%2==0:
+                return half*half
+            else:
+                return x*half*half
+        g=powerr(x,n)
+        a=g%M
+        return a
+    
